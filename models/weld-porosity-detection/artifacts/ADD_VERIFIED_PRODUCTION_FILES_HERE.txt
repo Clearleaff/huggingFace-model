@@ -1,0 +1,3 @@
+Copy only the approved production files for Klyff Weld Porosity Detection into this folder.
+See ../../../../docs/ARTIFACT_INVENTORY.md and ../docs/TECHNICAL_SPEC.md.
+Do not add secrets, customer data, training datasets, or unapproved files.

@@ -1,0 +1,15 @@
+{
+  "visibility": "private",
+  "gates": {
+    "artifact_integrity_verified": true,
+    "input_output_contract_verified": true,
+    "real_artifact_smoke_test_passed": true,
+    "ownership_and_distribution_rights_approved": false,
+    "training_dataset_provenance_approved": false,
+    "model_artifact_license_approved": false,
+    "held_out_detection_metrics_reproduced": false,
+    "target_hardware_benchmark_completed": false,
+    "public_support_and_security_contacts_added": false
+  },
+  "public_release_allowed": false
+}

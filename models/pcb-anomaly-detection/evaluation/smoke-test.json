@@ -1,0 +1,106 @@
+{
+  "test_type": "integration_smoke_test_not_accuracy_evaluation",
+  "model_version": "pcb_vision_obj_v0.01",
+  "confidence_threshold": 0.6,
+  "video_metadata": {
+    "width": 1408,
+    "height": 768,
+    "fps": 25.0,
+    "duration_seconds": 208.0
+  },
+  "samples": [
+    {
+      "timestamp_seconds": 27.0,
+      "event_label": "Spur",
+      "event_supported_by_model": false,
+      "detected_labels": [],
+      "detections": []
+    },
+    {
+      "timestamp_seconds": 35.0,
+      "event_label": "Open_circuit",
+      "event_supported_by_model": true,
+      "detected_labels": [],
+      "detections": []
+    },
+    {
+      "timestamp_seconds": 57.0,
+      "event_label": "Mouse_bite",
+      "event_supported_by_model": true,
+      "detected_labels": [],
+      "detections": []
+    },
+    {
+      "timestamp_seconds": 63.0,
+      "event_label": "Short",
+      "event_supported_by_model": true,
+      "detected_labels": [
+        "Mouse_bite"
+      ],
+      "detections": [
+        {
+          "class_id": 1,
+          "label": "Mouse_bite",
+          "confidence": 0.8719115257263184,
+          "box_xyxy": [
+            627.6666870117188,
+            306.49273681640625,
+            666.832275390625,
+            337.17938232421875
+          ]
+        },
+        {
+          "class_id": 1,
+          "label": "Mouse_bite",
+          "confidence": 0.8292774558067322,
+          "box_xyxy": [
+            630.4547729492188,
+            536.7636108398438,
+            664.88671875,
+            575.449462890625
+          ]
+        },
+        {
+          "class_id": 1,
+          "label": "Mouse_bite",
+          "confidence": 0.7772316932678223,
+          "box_xyxy": [
+            856.0587768554688,
+            361.85479736328125,
+            892.737060546875,
+            391.9983215332031
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp_seconds": 173.0,
+      "event_label": "Spurious_copper",
+      "event_supported_by_model": true,
+      "detected_labels": [],
+      "detections": []
+    },
+    {
+      "timestamp_seconds": 189.0,
+      "event_label": "Missing_hole",
+      "event_supported_by_model": true,
+      "detected_labels": [],
+      "detections": []
+    }
+  ],
+  "timing": {
+    "scope": "preprocess_plus_synchronous_inference_plus_postprocess_excludes_compilation_and_io",
+    "mean_ms_per_sample": 44.15394200016939,
+    "sample_count": 6,
+    "host": "x86_64"
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+    "opencv": "4.14.0"
+  },
+  "limitations": [
+    "Event windows are coarse demonstration-video metadata, not bounding-box ground truth.",
+    "This result must not be reported as mAP, precision, recall, or production latency SLA."
+  ]
+}

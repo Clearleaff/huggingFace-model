@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+HF_TOKEN
+.DS_Store
+.ipynb_checkpoints/
+.venv*/

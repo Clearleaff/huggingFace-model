@@ -1,0 +1,36 @@
+description: YOLOv8s DEFECT-YOLO, outputs restricted to eight selected trained classes;
+  no retraining
+author: Ultralytics
+date: '2026-10-31T12:32:32.976358'
+version: 8.2.87
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: Patches
+  1: Uneven
+  2: Blowhole
+  3: Break
+  4: Crack
+  5: Crescent_Gap
+  6: Punching
+  7: Scratches
+original_23class_indices:
+  0: 2
+  1: 4
+  2: 5
+  3: 6
+  4: 7
+  5: 8
+  6: 16
+  7: 21
+model_output_shape:
+- 1
+- 12
+- 8400
+model_output_note: YOLOv8 xywh (4) + eight class confidences; NMS applied externally

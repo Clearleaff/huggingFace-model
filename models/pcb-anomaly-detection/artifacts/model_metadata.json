@@ -1,0 +1,6 @@
+{
+  "framework": "OpenVINO_IR",
+  "manager_version": "0.1.0",
+  "model_name": "pcb_vision_obj_v0.01",
+  "model_version": "pcb_vision_obj_v0.01"
+}

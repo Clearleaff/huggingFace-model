@@ -1,0 +1,32 @@
+{
+  "model_id": "KlyffInc/plastic-injection-molding-inspection",
+  "model_version": "TO_CONFIRM",
+  "evaluation_date": "YYYY-MM-DD",
+  "dataset": {
+    "name": "TO_CONFIRM",
+    "version": "TO_CONFIRM",
+    "split": "test",
+    "sample_count": null,
+    "class_distribution": {},
+    "provenance_and_rights": "TO_CONFIRM"
+  },
+  "task_type": "TO_CONFIRM",
+  "protocol": {
+    "code_version": "TO_CONFIRM",
+    "runtime": "TO_CONFIRM",
+    "thresholds": {},
+    "metric_definitions": "TO_CONFIRM"
+  },
+  "metrics": [
+    {
+      "name": "TO_CONFIRM",
+      "value": null,
+      "unit": "TO_CONFIRM",
+      "scope": "overall or per-class",
+      "notes": "Add actual measured result"
+    }
+  ],
+  "limitations": [
+    "TO_CONFIRM"
+  ]
+}

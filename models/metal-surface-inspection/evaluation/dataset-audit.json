@@ -1,0 +1,30 @@
+{
+  "dataset_snapshot": "defect-det-clean-v1",
+  "audit_scope": "local metadata and YOLO label counts; no images redistributed",
+  "cleaning": {
+    "source_images": 4735,
+    "excluded_exact_byte_duplicates": 18,
+    "final_images": 4717,
+    "note": "Near-duplicates and image integrity require separate validation."
+  },
+  "splits": {
+    "train": {"images": 3817, "instances_all_23_classes": 6924, "instances_exposed_8_classes": 1933},
+    "validation": {"images": 426, "instances_all_23_classes": 793, "instances_exposed_8_classes": 231},
+    "test": {"images": 474, "instances_all_23_classes": 840, "instances_exposed_8_classes": 257}
+  },
+  "exposed_class_instances": {
+    "Patches": {"original_class_id": 2, "train": 663, "validation": 99, "test": 116},
+    "Uneven": {"original_class_id": 4, "train": 81, "validation": 6, "test": 12},
+    "Blowhole": {"original_class_id": 5, "train": 87, "validation": 10, "test": 18},
+    "Break": {"original_class_id": 6, "train": 96, "validation": 10, "test": 11},
+    "Crack": {"original_class_id": 7, "train": 53, "validation": 11, "test": 6},
+    "Crescent_Gap": {"original_class_id": 8, "train": 218, "validation": 21, "test": 26},
+    "Punching": {"original_class_id": 16, "train": 270, "validation": 30, "test": 29},
+    "Scratches": {"original_class_id": 21, "train": 465, "validation": 44, "test": 39}
+  },
+  "model_performance": {
+    "status": "pending_reproduction",
+    "metrics": [],
+    "reason": "No measured evaluation record tied to this exact filtered OpenVINO artifact was supplied."
+  }
+}

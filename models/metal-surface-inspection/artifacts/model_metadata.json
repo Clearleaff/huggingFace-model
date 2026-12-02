@@ -1,0 +1,7 @@
+{
+  "framework": "OpenVINO_IR",
+  "manager_version": "0.1.0",
+  "model_name": "metal_surface_obj_v0.01",
+  "model_version": "metal_surface_obj_v0.01",
+  "precision": "FP16"
+}

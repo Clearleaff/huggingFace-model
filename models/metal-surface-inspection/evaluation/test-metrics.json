@@ -1,0 +1,78 @@
+{
+  "model": "metal_surface_obj_v0.01",
+  "runtime": "OpenVINO",
+  "device": "CPU",
+  "dataset_snapshot": "defect-det-clean-v1",
+  "split": "test",
+  "images": 474,
+  "evaluation_scope": "eight exposed model classes only",
+  "prediction_floor_for_ap": 0.001,
+  "nms_iou": 0.7,
+  "operating_point": {
+    "confidence": 0.25,
+    "matching_iou": 0.5,
+    "micro_precision": 0.821678,
+    "micro_recall": 0.914397,
+    "true_positives": 235,
+    "false_positives": 51,
+    "false_negatives": 22
+  },
+  "map50": 0.92141,
+  "map50_95": 0.549382,
+  "per_class": {
+    "Patches": {
+      "ground_truth_instances": 116,
+      "predictions_at_operating_confidence": 134,
+      "ap50": 0.931627,
+      "ap50_95": 0.566844
+    },
+    "Uneven": {
+      "ground_truth_instances": 12,
+      "predictions_at_operating_confidence": 12,
+      "ap50": 0.800141,
+      "ap50_95": 0.637553
+    },
+    "Blowhole": {
+      "ground_truth_instances": 18,
+      "predictions_at_operating_confidence": 14,
+      "ap50": 0.949505,
+      "ap50_95": 0.443267
+    },
+    "Break": {
+      "ground_truth_instances": 11,
+      "predictions_at_operating_confidence": 15,
+      "ap50": 0.888227,
+      "ap50_95": 0.465079
+    },
+    "Crack": {
+      "ground_truth_instances": 6,
+      "predictions_at_operating_confidence": 6,
+      "ap50": 1.0,
+      "ap50_95": 0.651698
+    },
+    "Crescent_Gap": {
+      "ground_truth_instances": 26,
+      "predictions_at_operating_confidence": 27,
+      "ap50": 0.922678,
+      "ap50_95": 0.607162
+    },
+    "Punching": {
+      "ground_truth_instances": 29,
+      "predictions_at_operating_confidence": 31,
+      "ap50": 0.947422,
+      "ap50_95": 0.516613
+    },
+    "Scratches": {
+      "ground_truth_instances": 39,
+      "predictions_at_operating_confidence": 47,
+      "ap50": 0.931677,
+      "ap50_95": 0.506838
+    }
+  },
+  "timing": {
+    "scope": "decode, preprocess, synchronous inference, and postprocess; excludes model compilation and image I/O",
+    "total_seconds": 70.0367,
+    "mean_milliseconds_per_image": 147.7567
+  },
+  "method": "101-point interpolated AP at IoU 0.50:0.05:0.95; one-to-one greedy matching per class and image"
+}

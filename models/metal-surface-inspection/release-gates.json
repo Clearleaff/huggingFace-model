@@ -1,0 +1,15 @@
+{
+  "release_candidate": "0.1.0-rc1",
+  "gates": {
+    "model_ownership_and_distribution_authority_approved": false,
+    "component_dataset_terms_reviewed": false,
+    "agpl_or_enterprise_license_path_approved": false,
+    "public_support_and_security_contacts_added": false,
+    "source_checkpoint_parity_fixture_passed": false,
+    "target_production_hardware_benchmarked": false,
+    "artifact_integrity_verified": true,
+    "input_output_contract_verified": true,
+    "held_out_metrics_reproduced": true,
+    "no_training_images_in_model_repo": true
+  }
+}
