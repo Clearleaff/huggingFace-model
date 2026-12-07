@@ -15,6 +15,7 @@ from huggingface_hub import HfApi
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_ROOT = ROOT / "models"
 REPOS = (
+    "food-beverage-inspection",
     "metal-surface-inspection",
     "pcb-anomaly-detection",
     "plastic-injection-molding-inspection",

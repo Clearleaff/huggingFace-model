@@ -1,0 +1,18 @@
+{
+  "visibility": "private",
+  "model_name": "food_beverage_detection",
+  "model_version": "1.0.0",
+  "gates": {
+    "artifact_integrity_verified": true,
+    "input_output_contract_verified": true,
+    "held_out_detection_metrics_reproduced": true,
+    "source_checkpoint_parity_fixture_passed": false,
+    "runtime_inference_smoke_test_passed": false,
+    "target_production_hardware_benchmarked": false,
+    "ownership_and_distribution_authority_approved": false,
+    "training_dataset_provenance_approved": false,
+    "agpl_or_enterprise_license_path_approved": false,
+    "public_support_and_security_contacts_added": false
+  },
+  "public_release_allowed": false
+}

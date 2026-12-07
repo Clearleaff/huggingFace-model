@@ -1,0 +1,7 @@
+{
+  "framework": "OpenVINO_IR",
+  "manager_version": "0.1.0",
+  "model_name": "food_beverage_detection",
+  "model_version": "1.0.0",
+  "precision": "FP32"
+}
