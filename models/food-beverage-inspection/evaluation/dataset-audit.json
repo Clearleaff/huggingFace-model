@@ -1,0 +1,89 @@
+{
+  "dataset": "defects_dataset",
+  "annotation_format": "YOLO object detection: class_id, x_center, y_center, width, height; coordinates normalized to [0, 1]",
+  "classes": [
+    { "id": 0, "name": "label_missing" },
+    { "id": 1, "name": "label_defect" },
+    { "id": 2, "name": "low_fill" },
+    { "id": 3, "name": "cap_defect" },
+    { "id": 4, "name": "foreign_object" }
+  ],
+  "totals": {
+    "images": 2546,
+    "label_files": 2546,
+    "images_missing_label_file": 0,
+    "empty_label_images": 98,
+    "orphan_label_files": 0,
+    "malformed_annotation_rows": 0,
+    "out_of_range_class_ids": 0,
+    "invalid_or_out_of_bounds_boxes": 0,
+    "instances": 5235
+  },
+  "splits": {
+    "train": {
+      "images": 2172,
+      "label_files": 2172,
+      "images_missing_label_file": 0,
+      "empty_label_images": 77,
+      "orphan_label_files": 0,
+      "malformed_annotation_rows": 0,
+      "out_of_range_class_ids": 0,
+      "invalid_or_out_of_bounds_boxes": 0,
+      "instances_per_class": {
+        "label_missing": 1840,
+        "label_defect": 1021,
+        "low_fill": 867,
+        "cap_defect": 432,
+        "foreign_object": 329
+      }
+    },
+    "valid": {
+      "images": 240,
+      "label_files": 240,
+      "images_missing_label_file": 0,
+      "empty_label_images": 16,
+      "orphan_label_files": 0,
+      "malformed_annotation_rows": 0,
+      "out_of_range_class_ids": 0,
+      "invalid_or_out_of_bounds_boxes": 0,
+      "instances_per_class": {
+        "label_missing": 264,
+        "label_defect": 96,
+        "low_fill": 54,
+        "cap_defect": 22,
+        "foreign_object": 30
+      }
+    },
+    "test": {
+      "images": 134,
+      "label_files": 134,
+      "images_missing_label_file": 0,
+      "empty_label_images": 5,
+      "orphan_label_files": 0,
+      "malformed_annotation_rows": 0,
+      "out_of_range_class_ids": 0,
+      "invalid_or_out_of_bounds_boxes": 0,
+      "instances_per_class": {
+        "label_missing": 138,
+        "label_defect": 49,
+        "low_fill": 38,
+        "cap_defect": 21,
+        "foreign_object": 34
+      }
+    }
+  },
+  "audit_scope": {
+    "checked": [
+      "Image and YOLO label-file counts for train, valid, and test",
+      "Missing and orphan label files",
+      "Empty annotation files (counted as background images)",
+      "YOLO annotation row format and numeric values",
+      "Class IDs and normalized bounding-box bounds"
+    ],
+    "not_checked": [
+      "Image decoding/corruption",
+      "Duplicate or near-duplicate images and split leakage",
+      "Dataset licensing or redistribution rights"
+    ]
+  }
+}

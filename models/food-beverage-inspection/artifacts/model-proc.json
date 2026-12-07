@@ -1,0 +1,28 @@
+{
+  "json_schema_version": "2.2.0",
+  "input_preproc": [
+    {
+      "params": {
+        "resize": "aspect-ratio",
+        "range": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "output_postproc": [
+    {
+      "converter": "yolo_v8",
+      "labels": [
+        "label_missing",
+        "label_defect",
+        "low_fill",
+        "cap_defect",
+        "foreign_object"
+      ],
+      "confidence_threshold": 0.45,
+      "iou_threshold": 0.5
+    }
+  ]
+}
